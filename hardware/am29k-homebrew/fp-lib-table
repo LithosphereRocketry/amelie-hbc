@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Package_PGA")(type "KiCad")(uri "${KIPRJMOD}/libraries/footprints/Package_PGA.pretty")(options "")(descr ""))
+  (lib (name "Connector_Custom")(type "KiCad")(uri "${KIPRJMOD}/libraries/footprints/Connector_Custom.pretty")(options "")(descr ""))
+)
